@@ -1,0 +1,22 @@
+test_closed_input (test_cli.InputTests.test_closed_input) ... ok
+test_keyboard (test_cli.InputTests.test_keyboard) ... ok
+test_comments_and_case (test_emulator.AssemblerTests.test_comments_and_case) ... ok
+test_errors (test_emulator.AssemblerTests.test_errors) ... ok
+test_bad_programs (test_emulator.EmulatorTests.test_bad_programs) ... ok
+test_binary_operations (test_emulator.EmulatorTests.test_binary_operations) ... ok
+test_functions (test_emulator.EmulatorTests.test_functions) ... ok
+test_math_errors (test_emulator.EmulatorTests.test_math_errors) ... ok
+test_neg (test_emulator.EmulatorTests.test_neg) ... ok
+test_push (test_emulator.EmulatorTests.test_push) ... ok
+test_variables (test_emulator.EmulatorTests.test_variables) ... ok
+test_precedence (test_emulator.LanguageTests.test_precedence) ... ok
+test_syntax_errors (test_emulator.LanguageTests.test_syntax_errors) ... ok
+test_tree (test_emulator.LanguageTests.test_tree) ... ok
+test_two_variables (test_emulator.LanguageTests.test_two_variables) ... ok
+test_graphs (test_emulator.PlotTests.test_graphs) ... ok
+test_invalid_domain_and_options (test_emulator.PlotTests.test_invalid_domain_and_options) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.083s
+
+OK
