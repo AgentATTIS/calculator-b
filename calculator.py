@@ -80,5 +80,7 @@ if __name__ == '__main__':
             print(f'График построен. Недопустимых точек: {skipped}')
         else:
             print(run(program, x=a.x, y=a.y))
+    except EOFError:
+        p.exit(1, "Ошибка: Выражение не введено\n")
     except (ValueError, OSError, ImportError) as exc:
         p.exit(1, f'Ошибка: {exc}\n')
